@@ -199,12 +199,12 @@ def triage_email_v3(email_text: str) -> dict:
 """
         raw2 = call_model(system_v3_base, fix_prompt)
         ticket = parse_json_response(raw2)
-
+        
     return ticket
 
 
 
-#JUST TO RUN EVERYTHING AND SAVE RESULTS IN A JSON FILE
+#JUST TO RUN EVERYTHING AND SAVE RESULTS IN A JSON FILE FOR THE FORMAT
 def run_all():
     results = {}
 
